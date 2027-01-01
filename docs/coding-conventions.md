@@ -51,7 +51,8 @@ Lower Camel Case は、最初の単語を小文字で始め、2語目以降の�
 ## 4. フォーマット
 
 - 文字コードは UTF-8、改行は LF とする。
-- Java の見た目は、Eclipse の保存時フォーマットに合わせる。
+- Java の整形には [Eclipse のフォーマッタープロファイル](../config/eclipse-java-formatter.xml) を使う。Eclipse ではこの XML をインポートする。
+- VS Code では、リポジトリのルートを開き、推奨拡張機能の Language Support for Java by Red Hat を入れる。ワークスペース設定で同じプロファイルが読み込まれ、Java ファイルの保存時に整形される。
 - HTML、CSS、JavaScript のインデントはスペース2つとする。
 - 1ファイルに置く public クラスは1つとする。そのクラスの中のメソッドは複数あってよい。ファイル名は、その public クラス名と同じにする。
 - import にワイルドカードは使わない。
